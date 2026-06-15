@@ -1,0 +1,90 @@
+[
+    {
+        "id": 1781263530,
+        "datum": "12.06.2026 11:25",
+        "jmeno": "vojta pracka",
+        "ucebna": "text",
+        "pc": "36",
+        "typ": "Software",
+        "popis": "byjebal sa windows",
+        "priorita": "Vysoká",
+        "stav": "Nové"
+    },
+    {
+        "id": 1781265333,
+        "datum": "13.06.2026 4:23",
+        "jmeno": "Spotify ondrey",
+        "ucebna": "313",
+        "pc": "2",
+        "typ": "Software",
+        "popis": "Photoshop - disky",
+        "priorita": "Vysoká",
+        "stav": "Nové"
+    },
+    {
+        "id": 1781530597,
+        "datum": "15.06.2026 15:36",
+        "jmeno": "Vojtoprsk Pradovník",
+        "ucebna": "310",
+        "pc": "434343",
+        "typ": "Software",
+        "popis": "Vyjebaly sa pojistky",
+        "priorita": "Vysoká",
+        "stav": "Nové"
+    },
+    {
+        "id": 1781530597,
+        "datum": "15.06.2026 15:36",
+        "jmeno": "Vojtoprsk Pradovník",
+        "ucebna": "310",
+        "pc": "434343",
+        "typ": "Software",
+        "popis": "Vyjebaly sa pojistky",
+        "priorita": "Vysoká",
+        "stav": "Nové"
+    },
+    {
+        "id": 1781530795,
+        "datum": "15.06.2026 15:39",
+        "jmeno": "čěščěščěščšěčšěčěščěščěščěčěšč",
+        "ucebna": "307",
+        "pc": "čěčščěčěčěčšě",
+        "typ": "Software",
+        "popis": "čěčěčěčěčě",
+        "priorita": "Nízká",
+        "stav": "Nové"
+    },
+    {
+        "id": 1781530978,
+        "datum": "15.06.2026 15:42",
+        "jmeno": "fdfd",
+        "ucebna": "307",
+        "pc": "fd",
+        "typ": "Software",
+        "popis": "fd",
+        "priorita": "Nízká",
+        "stav": "Nové"
+    },
+    {
+        "id": 1781531429,
+        "datum": "15.06.2026 15:50",
+        "jmeno": "Ahoj",
+        "ucebna": "312",
+        "pc": "12",
+        "typ": "Software",
+        "popis": "Klávesnice",
+        "priorita": "Nespěchá",
+        "stav": "nové"
+    },
+    {
+        "id": 1781531484,
+        "datum": "15.06.2026 15:51",
+        "jmeno": "čščščščš ščššč ",
+        "ucebna": "307",
+        "pc": "434343",
+        "typ": "Software",
+        "popis": "d",
+        "priorita": "Nespěchá",
+        "stav": "Nové"
+    }
+]
